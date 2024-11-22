@@ -9,7 +9,7 @@
 - Option to take an iterator as input argument to the functions as opposed to always taking a collection. 
 - Minor naming changes based on feedback
 
-## Future Roadmap
+## Future Plans
 
 - Support for Monads
 - Benchmarking and optimizing performance of collections
